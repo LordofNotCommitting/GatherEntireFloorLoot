@@ -37,6 +37,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3598569203
 
 Changelog:
 
+v1.05:
+
+Broken due to Quasimorph 1.1 update. Now fixed.
+
 v1.04
 
 Amputated corpses now disappear.
