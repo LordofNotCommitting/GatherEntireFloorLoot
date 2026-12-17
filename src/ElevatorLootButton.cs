@@ -224,7 +224,7 @@ namespace GatherEntireFloorLoot
                 {
                     v._tabsView.AddTab(v._itemsOnFloorView, pc_itemOnFloor.Storage, TabType.Nymeric, false);
                 }
-                v._hideAfterItemsOnFloorLooted = (v._tabsView.TabsCount > 0);
+                //v._hideAfterItemsOnFloorLooted = (v._tabsView.TabsCount > 0);
                 v._tabsView.SelectAndShowFirstTab();
             }).SetBackOnBackgroundClick(true);
         }
@@ -450,7 +450,7 @@ namespace GatherEntireFloorLoot
                 {
                     v._tabsView.AddTab(v._itemsOnFloorView, pc_itemOnFloor.Storage, TabType.Nymeric, false);
                 }
-                v._hideAfterItemsOnFloorLooted = (v._tabsView.TabsCount > 0);
+                //v._hideAfterItemsOnFloorLooted = (v._tabsView.TabsCount > 0);
                 v._tabsView.SelectAndShowFirstTab();
 
             }).SetBackOnBackgroundClick(true);
